@@ -18,7 +18,7 @@ spec:
           command: ["/bin/sh", "-ec"]
           args:
             - |
-              printf '%s\n' '<!doctype html><title>Hello, World!</title><h1>Hello, World!!!!!</h1>' > /usr/share/nginx/html/index.html
+              printf '%s\n' '<!doctype html><title>Hello, World!</title><h1>Hello, World!!!!!einself</h1>' > /usr/share/nginx/html/index.html
               exec nginx -g 'daemon off;'
           ports:
             - containerPort: 80
